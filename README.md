@@ -282,6 +282,7 @@ This library contains a PyTorch implementation of the SO(3) equivariant CNNs for
 154. [Koila](https://github.com/rentruewang/koila): A simple wrapper around pytorch that prevents CUDA out of memory issues.
 155. [Renate](https://github.com/awslabs/renate): A library for real-world continual learning.
 156. [ANEE](https://github.com/abkmystery/ANEE) – Adaptive Neural Execution Engine for PyTorch transformers. Provides per-token dynamic layer skipping, profiler-based gating, and KV-cache-safe sparse inference.
+157. [torchvulkan](https://github.com/zainsharief/torchvulkan): A cross-platform Vulkan backend for PyTorch. Registers a native `vulkan` device, so you can train and run models on any Vulkan 1.3 GPU (AMD, Intel Arc, NVIDIA, Apple Silicon) without CUDA, ROCm, or vendor-specific toolkits.
 
 
 ## Tutorials, books, & examples
