@@ -137,6 +137,7 @@ This library contains a PyTorch implementation of the SO(3) equivariant CNNs for
 8. [convert_torch_to_pytorch](https://github.com/clcarwin/convert_torch_to_pytorch): Convert torch t7 model to pytorch model and source.
 9. [pretrained-models.pytorch](https://github.com/Cadene/pretrained-models.pytorch): The goal of this repo is to help to reproduce research papers results.  
 10. [pytorch_fft](https://github.com/locuslab/pytorch_fft): PyTorch wrapper for FFTs
+11. [huggingface-models-hub-mcp](https://github.com/theluckystrike/huggingface-models-hub-mcp) - Zero-key MCP server for searching Hugging Face PyTorch model cards, tags, and download counts.
 11. [caffe_to_torch_to_pytorch](https://github.com/fanq15/caffe_to_torch_to_pytorch)
 12. [pytorch-extension](https://github.com/sniklaus/pytorch-extension): This is a CUDA extension for PyTorch which computes the Hadamard product of two tensors.
 13. [tensorboard-pytorch](https://github.com/lanpa/tensorboard-pytorch): This module saves PyTorch tensors in tensorboard format for inspection. Currently supports scalar, image, audio, histogram features in tensorboard.
