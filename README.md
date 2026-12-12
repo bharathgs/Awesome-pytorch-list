@@ -282,6 +282,7 @@ This library contains a PyTorch implementation of the SO(3) equivariant CNNs for
 154. [Koila](https://github.com/rentruewang/koila): A simple wrapper around pytorch that prevents CUDA out of memory issues.
 155. [Renate](https://github.com/awslabs/renate): A library for real-world continual learning.
 156. [ANEE](https://github.com/abkmystery/ANEE) – Adaptive Neural Execution Engine for PyTorch transformers. Provides per-token dynamic layer skipping, profiler-based gating, and KV-cache-safe sparse inference.
+157. [gpudyno](https://github.com/Sudhendra/gpudyno): Predict NVIDIA H200 SXM latency, peak VRAM, OOM risk, and Speed-of-Light headroom on your CPU via PyTorch FakeTensor tracing, with a GitHub Actions PR regression gate, MCP server, and cloud GPU hardware certifier.
 
 
 ## Tutorials, books, & examples
