@@ -713,6 +713,7 @@ Janai, J., Güney, F., Ranjan, A., Black, M. and Geiger, A., Unsupervised Learni
 344. [MagNet](https://github.com/matthew-hirn/magnet): Official implementation of the NeurIPS2021 paper "MagNet: A Neural Network for Directed Graphs".
 345. [Semantic Search](https://github.com/kuutsav/information-retrieval): Latest in the field of neural information retrieval / semantic search.
 346. [FreeGrad](https://github.com/tbox98/FreeGrad) - PyTorch library for custom backward passes, straight-through estimators and gradient transforms.
+347. [ManifoldDiff](https://github.com/sashwat2212/manifolddiff) - PyTorch & Triton implementation of Metric Similarity Analysis (NeurIPS 2026 Best Paper, arXiv:2603.28764) for intrinsic Riemannian and Fisher-Rao geometry diffing of LLM checkpoints, LoRA adapters, and 4-bit quantized models.
 
 
 ## Talks & conferences
